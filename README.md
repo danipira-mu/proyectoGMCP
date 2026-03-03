@@ -39,4 +39,4 @@ feature/* → nuevas funcionalidades
 
 
 ## Autores
-Daniel Piratoba
+Daniel Piratoba Muñoz
